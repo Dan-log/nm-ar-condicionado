@@ -42,3 +42,13 @@ Resposta esperada:
 ## Observação
 
 O arquivo `.env` é local e não deve ser enviado ao GitHub. O `.env.example` pode ser publicado como modelo.
+## Objetivo do projeto
+
+Apresentar os serviços da N&M Ar Condicionado e iniciar o desenvolvimento de uma plataforma web para apoiar a organização e divulgação das atividades da empresa.
+
+## Serviços oferecidos
+
+- Instalação de ar-condicionado.
+- Manutenção preventiva e corretiva.
+- Higienização de equipamentos.
+- Reparos e assistência técnica.
