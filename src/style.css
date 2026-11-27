@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f6f8; color: #263238; }
+header { padding: 38px 20px; text-align: center; color: #fff; background: #123b5d; }
+header h1 { margin: 0 0 10px; }
+main { width: min(900px, 100% - 32px); margin: 30px auto; }
+.card { background: #fff; padding: 24px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 8px #00000012; }
+#status-api { font-weight: bold; }
+.ok { color: #18794e; }
+.erro { color: #b42318; }
+li { margin: 10px 0; }
+footer { padding: 18px; text-align: center; color: #fff; background: #123b5d; }
